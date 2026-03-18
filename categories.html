@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Categories</title>
+<link rel="stylesheet" href="assets/css/js/categories.css">
+  <link href="https://fonts.googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+<div class="logo"> GroCo</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="#">About Us</a>
+<a href="categories.html" class="active">Categories</a>
+<a href="#">Contact</a>
+</nav>
+
+<div class="icons">
+<span>🔍</span>
+<span>🛒</span>
+<span>👤</span>
+</div>
+</header>
+
+
+<section class="category-page">
+
+<!-- LEFT CATEGORY MENU -->
+
+<div class="category-menu">
+
+<h2>Categories</h2>
+
+<ul>
+<li onclick="filterProducts('vegetables')">Vegetables</li>
+<li onclick="filterProducts('fruits')">Fruits</li>
+<li onclick="filterProducts('dairy')">Dairy Products</li>
+<li onclick="filterProducts('meat')">Fresh Meats</li>
+</ul>
+
+</div>
+
+
+<!-- PRODUCTS GRID -->
+
+<div class="product-grid" id="productGrid">
+
+<!-- Products inserted by JS -->
+
+</div>
+
+</section>
+
+<div class="back-btn">
+<a href="index.html">⬅ Back</a>
+</div>
+
+<footer>
+    <div class="footer-container">
+      <div class="footer-brand">
+        <h3>GroCo</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        <div class="social-icons">
+  <i class="fab fa-facebook"></i>
+  <i class="fab fa-instagram"></i>
+  <i class="fab fa-twitter"></i>
+  <i class="fab fa-whatsapp"></i>
+</div>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact Info</h4>
+        <p>📞 +123-9887-0987</p>
+        <p>📧 gayauthi@gmail.com</p>
+        <p>📍 Mumbai, India - 9989876</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li>Home</li>
+          <li>Features</li>
+          <li>Products</li>
+          <li>Categories</li>
+          <li>Review</li>
+          <li>Blog</li>
+        </ul>
+      </div>
+      <div class="footer-newsletter">
+        <h4>Newsletter</h4>
+        <input type="email" placeholder="Enter Your Email">
+        <button onclick="subscribe()">Subscribe</button>
+      </div>
+    </div>
+  </footer>
+
+
+<script src="assets/css/js/categories.js"></script>
+
+</body>
+</html>

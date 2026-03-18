@@ -1,0 +1,140 @@
+body {
+  font-family:'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 80px;
+background:#f4d7c7;
+font-size: larger;
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+color:#2f7d32;
+}
+
+nav a{
+margin:0 15px;
+text-decoration:none;
+color:#2f7d32;
+font-weight:600;
+}
+
+nav .active{
+color:#f47c3c;
+border-bottom:2px solid #f47c3c;
+}
+
+.icons span{
+margin-left:15px;
+font-size:20px;
+cursor:pointer;
+}
+
+.aboutus {
+  max-width: 900px;
+  margin: 50px auto;
+  background: #fff;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.aboutus h2 {
+  color: #2f7d32; /* green heading */
+  margin-bottom: 20px;
+}
+
+.aboutus-content p {
+  color:#2f7d32; ;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+#aboutus-image {
+  margin-top: 30px;
+  text-align: center;
+  font-size: larger;
+}
+
+#aboutus-image img {
+  max-width: 300px;
+  border-radius: 8px;
+  size: 200px;
+}
+
+button {
+  margin-top: 20px;
+  background:red; /* orange button */
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+button:hover {
+  background:green; /* darker orange hover */
+}
+
+
+footer {
+  background:#f4d7c7;;
+  color: orange;
+  padding: 40px;
+  font-size: larger;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer-container h4 {
+  margin-bottom: 10px;
+  color: #2f7d32; /* green headings */
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin: 5px 0;
+}
+
+.footer-newsletter input {
+  padding: 8px;
+  margin-right: 5px;
+}
+
+.footer-newsletter button {
+  background: #2f7d32; /* green button */
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.footer-newsletter button:hover {
+  background: #245d27; /* darker green hover */
+}
+
+.social-icons i {
+  font-size: 20px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+.fa-facebook { color: #1877F2; }
+.fa-instagram { color: #E4405F; }
+.fa-twitter { color: #1DA1F2; }
+.fa-whatsapp { color: #25D366; }
